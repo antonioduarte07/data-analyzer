@@ -1,0 +1,12 @@
+id,nome,idade,salario,departamento,anos_experiencia
+1,João Silva,28,5000.00,Tecnologia,3
+2,Maria Santos,35,7500.00,Marketing,8
+3,Pedro Oliveira,42,9000.00,Vendas,12
+4,Ana Costa,29,5500.00,Tecnologia,4
+5,Carlos Souza,38,8200.00,Financeiro,10
+6,Julia Lima,26,4800.00,Recursos Humanos,2
+7,Rafael Martins,45,11000.00,Vendas,18
+8,Fernanda Alves,31,6000.00,Marketing,5
+9,Lucas Pereira,33,7000.00,Tecnologia,7
+10,Patricia Rocha,40,9500.00,Financeiro,15
+
